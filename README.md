@@ -2,7 +2,7 @@
 
 # Portfolio – Lilou Tibbaut
 
-Portfolio de Lilou Tibbaut, étudiante à Epitech Marseille (année préparatoire au MSc Pro, parcours IA & Data visé), à la recherche d'une alternance de 30 mois en IA, data ou développement web à partir de janvier 2027.
+Portfolio de Lilou Tibbaut, étudiante au MSc Pro d'Epitech Marseille (parcours IA & Data visé), à la recherche d'une alternance de 33 mois en développement, IA ou data, disponible dès maintenant.
 
 **Site en ligne :** https://liloutbbt.github.io/Mon-Portfolio/
 
