@@ -101,6 +101,7 @@ main:focus { outline: none; }
 
 .grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .grille-2 { grid-template-columns: repeat(2, 1fr); }
+.grille-3 { grid-template-columns: repeat(3, 1fr); }
 .grille-4 { grid-template-columns: repeat(4, 1fr); }
 
 .colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
@@ -430,7 +431,7 @@ main:focus { outline: none; }
   .photo { width: 200px; }
   .boutons { flex-direction: column; text-align: center; }
 
-  .grille, .grille-2, .grille-4, .colonnes, .contact { grid-template-columns: 1fr; }
+  .grille, .grille-2, .grille-3, .grille-4, .colonnes, .contact { grid-template-columns: 1fr; }
   .contact { padding: 28px 20px; }
   .epitech h3 { font-size: 2rem; }
 

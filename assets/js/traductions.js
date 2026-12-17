@@ -116,7 +116,6 @@ const anglais = {
   "cv.barmaidTexte": "Le Grand Large (La Ciotat) and other venues: POS software, team scheduling, fixing equipment during service",
   "cv.competences": "Skills",
   "cv.langages": "Development",
-  "cv.web": "Web and CMS",
   "cv.outils": "Tools, DevOps and AI",
   "cv.langues": "Languages",
   "cv.horsEcran": "Away from the screen",
